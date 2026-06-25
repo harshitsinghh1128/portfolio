@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harshit Singh — Full Stack Mobile Developer (Aspiring)</title>
+  <meta name="description" content="Portfolio of Harshit Singh, a Computer Science Engineering student & aspiring Full Stack Mobile Developer building modern, scalable mobile applications." />
+  <meta name="theme-color" content="#000000" />
+  <meta name="author" content="Harshit Singh" />
+  <meta property="og:title" content="Harshit Singh — Full Stack Mobile Developer (Aspiring)" />
+  <meta property="og:description" content="Building intuitive digital experiences through thoughtful engineering, modern design, and continuous learning." />
+
+  <!-- Preload fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script type="module" crossorigin src="/assets/index-iwWUb5Vj.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-9tc-2AMw.css">
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div id="cursor-dot" class="cursor-dot"></div>
+  <div id="cursor-follower" class="cursor-follower"></div>
+
+  <!-- Loading screen -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="loader-line"></div>
+      <span class="loader-text">Loading Experience</span>
+    </div>
+  </div>
+
+  <!-- Three.js Canvas -->
+  <canvas id="intro-canvas"></canvas>
+
+  <!-- Floating Background Blobs -->
+  <div id="bg-blobs" class="bg-blobs">
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="bg-blob blob-3"></div>
+  </div>
+
+  <!-- Hologram overlay (positioned over canvas) -->
+  <div id="hologram-overlay" class="hologram-overlay">
+    <div class="hologram-line hologram-line-1">ASPIRING DEVELOPER</div>
+    <div class="hologram-line hologram-line-2">HARSHIT SINGH</div>
+    <div class="hologram-line hologram-line-3">Full Stack Mobile Developer</div>
+  </div>
+
+  <!-- Scroll hint -->
+  <div id="scroll-hint" class="scroll-hint">
+    <div class="scroll-hint-line"></div>
+    <span>Scroll to explore</span>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav id="navbar" class="navbar">
+    <div class="navbar-inner">
+      <a href="#" class="navbar-logo" id="navbar-logo">HS</a>
+      <div class="navbar-links">
+        <a href="#about" class="navbar-link" data-section="about">About</a>
+        <a href="#journey" class="navbar-link" data-section="journey">Journey</a>
+        <a href="#projects" class="navbar-link" data-section="projects">Work</a>
+        <a href="#tech" class="navbar-link" data-section="tech">Stack</a>
+        <a href="#contact" class="navbar-link navbar-link-cta" data-section="contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content">
+
+    <!-- About Section -->
+    <section id="about" class="section section-about">
+      <div class="section-inner">
+        <div class="section-label">01 — About</div>
+        <h2 class="section-heading">
+          <span class="heading-line">I turn ideas into</span>
+          <span class="heading-line">products people</span>
+          <span class="heading-line"><em>actually use.</em></span>
+        </h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p class="about-paragraph">
+              I am a Computer Science Engineering student with a strong passion for software development, especially mobile application development. My primary focus is building modern, scalable, and user-friendly applications that solve real-world problems.
+            </p>
+            <p class="about-paragraph">
+              I enjoy creating products rather than simply completing coding assignments. My interest lies in combining intuitive UI/UX with efficient backend systems to deliver polished digital experiences.
+            </p>
+            <p class="about-paragraph">
+              Currently, I am building my foundation in full-stack development while actively participating in hackathons, personal projects, and continuous learning. I believe in learning by building — every project I create teaches me something new about engineering, design, teamwork, or problem-solving. My long-term goal is to become a world-class Full Stack Mobile Developer capable of designing and developing products from idea to deployment.
+            </p>
+          </div>
+          <div class="about-stats">
+            <div class="stat" id="stat-1">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">Projects Shipped</span>
+            </div>
+            <div class="stat" id="stat-2">
+              <span class="stat-number">🏆 3rd</span>
+              <span class="stat-label">College Hackathon</span>
+            </div>
+            <div class="stat" id="stat-3">
+              <span class="stat-number">∞</span>
+              <span class="stat-label">Passion for Craft</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journey Section -->
+    <section id="journey" class="section section-journey">
+      <div class="section-inner">
+        <div class="section-label">02 — Journey</div>
+        <h2 class="section-heading">
+          <span class="heading-line">The path that</span>
+          <span class="heading-line">shaped my <em>craft.</em></span>
+        </h2>
+        <div class="timeline" id="timeline">
+          <div class="timeline-line" id="timeline-line"></div>
+
+          <div class="timeline-item" data-year="2025">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-year">2025</span>
+              <h3 class="timeline-title">The Beginning</h3>
+              <p class="timeline-desc">Started my journey into Computer Science and software development. Learned programming fundamentals and problem-solving. Explored HTML, CSS, JavaScript, and version control using Git & GitHub. Built my first web projects and learned the basics of deployment. Discovered a strong passion for building digital products rather than just writing code.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-year="2026">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-year">2026</span>
+              <h3 class="timeline-title">Exploring Full Stack Development</h3>
+              <p class="timeline-desc">Shifted primary focus toward Mobile Application Development. Started learning Flutter and Dart for cross-platform development. Began studying Java for backend development and REST APIs. Participated in hackathons and collaborated on real-world product ideas. Built projects such as ParKez, Marupade, Novaris, and ENVISENSE. Started creating a professional developer portfolio and strengthening my GitHub profile.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-year="Present">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-year">Present</span>
+              <h3 class="timeline-title">Continuing to Grow</h3>
+              <p class="timeline-desc">Continuously improving Flutter and backend development skills. Learning databases, software architecture, and system design. Building production-quality full-stack applications. Expanding my portfolio with meaningful projects. Preparing for internships and opportunities in software engineering while continuously learning modern technologies.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-projects">
+      <div class="section-inner">
+        <div class="section-label">03 — Work</div>
+        <h2 class="section-heading">
+          <span class="heading-line">Selected</span>
+          <span class="heading-line"><em>projects.</em></span>
+        </h2>
+        <div class="projects-grid" id="projects-grid">
+
+          <article class="project-card" id="project-1" data-tilt>
+            <div class="project-card-inner">
+              <div class="project-image">
+                <div class="project-image-placeholder illustration-novaris">
+                  <div class="bitmoji-novaris">
+                    <div class="bitmoji-bulb">
+                      <div class="bulb-glow"></div>
+                      <div class="bulb-glass"></div>
+                      <div class="bulb-filament"></div>
+                      <div class="bulb-base"></div>
+                    </div>
+                    <div class="floating-badge badge-1">+1</div>
+                    <div class="floating-badge badge-2">💡</div>
+                    <div class="floating-star star-1">★</div>
+                    <div class="floating-star star-2">★</div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">Novaris</h3>
+                <p class="project-description">A startup idea validation platform for students to showcase ideas, receive community upvotes, validate concepts, and connect innovative ideas with potential investors or mentors.</p>
+                <div class="project-tags">
+                  <span class="tag">React</span>
+                  <span class="tag">Tailwind CSS</span>
+                  <span class="tag">JavaScript</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" id="project-2" data-tilt>
+            <div class="project-card-inner">
+              <div class="project-image">
+                <div class="project-image-placeholder illustration-marupade">
+                  <div class="bitmoji-marupade">
+                    <div class="bitmoji-package">
+                      <div class="package-lid"></div>
+                      <div class="package-tape"></div>
+                    </div>
+                    <div class="bitmoji-glass">
+                      <div class="glass-lens"></div>
+                      <div class="glass-handle"></div>
+                    </div>
+                    <div class="floating-sparkle sparkle-1">✦</div>
+                    <div class="floating-sparkle sparkle-2">✦</div>
+                    <div class="floating-pin">📍</div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">Marupade</h3>
+                <p class="project-description">A smart campus Lost & Found platform enabling students to report lost or found items with ownership verification before claims are approved. Built during a hackathon sprint.</p>
+                <div class="project-tags">
+                  <span class="tag">Flutter</span>
+                  <span class="tag">Node.js</span>
+                  <span class="tag">Express.js</span>
+                  <span class="tag">MongoDB</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" id="project-3" data-tilt>
+            <div class="project-card-inner">
+              <div class="project-image">
+                <div class="project-image-placeholder illustration-parkez">
+                  <div class="bitmoji-parkez">
+                    <div class="bitmoji-phone">
+                      <div class="phone-body">
+                        <div class="phone-screen-content">
+                          <div class="qr-code">
+                            <div class="qr-square qr-sq-1"></div>
+                            <div class="qr-square qr-sq-2"></div>
+                            <div class="qr-square qr-sq-3"></div>
+                            <div class="qr-square qr-sq-4"></div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="floating-badge badge-parking">P</div>
+                    <div class="floating-badge badge-car">🚗</div>
+                    <div class="radar-circle circle-1"></div>
+                    <div class="radar-circle circle-2"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">ParKez</h3>
+                <p class="project-description">A smart campus parking management solution that simplifies parking through QR-based authentication and real-time vehicle tracking for educational campuses.</p>
+                <div class="project-tags">
+                  <span class="tag">Flutter</span>
+                  <span class="tag">Dart</span>
+                  <span class="tag">SQLite</span>
+                  <span class="tag">QR Code</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" id="project-4" data-tilt>
+            <div class="project-card-inner">
+              <div class="project-image">
+                <div class="project-image-placeholder illustration-envisense">
+                  <div class="bitmoji-envisense">
+                    <div class="bitmoji-sensor">
+                      <div class="sensor-globe">
+                        <div class="globe-continent continent-1"></div>
+                        <div class="globe-continent continent-2"></div>
+                      </div>
+                      <div class="sensor-ring"></div>
+                    </div>
+                    <div class="floating-weather weather-cloud">☁️</div>
+                    <div class="floating-weather weather-sun">☀️</div>
+                    <div class="floating-chart chart-bar-1"></div>
+                    <div class="floating-chart chart-bar-2"></div>
+                    <div class="floating-chart chart-bar-3"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">EnviSense</h3>
+                <p class="project-description">An AI environmental monitoring platform that collects sensor data, visualizes environmental conditions, and integrates AI-based prediction systems for proactive insights.</p>
+                <div class="project-tags">
+                  <span class="tag">Flutter</span>
+                  <span class="tag">Python</span>
+                  <span class="tag">AI/ML</span>
+                  <span class="tag">Charts</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="tech" class="section section-tech">
+      <div class="section-inner">
+        <div class="section-label">04 — Stack</div>
+        <h2 class="section-heading">
+          <span class="heading-line">Technologies I</span>
+          <span class="heading-line"><em>work with.</em></span>
+        </h2>
+        <div class="tech-categories">
+
+          <div class="tech-category" id="tech-languages">
+            <h3 class="tech-category-title">Languages</h3>
+            <div class="tech-grid">
+              <div class="tech-item" data-tech="java">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.851 18.56s-.917.534.653.714c.575.085 1.239.134 1.913.134 1.084 0 2.138-.125 3.149-.363l-.093.185c-1.205.602-5.149.306-5.622-.67M8.276 15.933s-1.028.762.542.924c.456.038.921.066 1.393.066 1.725 0 3.005-.209 3.005-.209l-.131.232c-1.527.557-5.145.266-5.809-.613M13.116 11.475c.545.627-.144 1.19-.144 1.19s1.382-.713.747-1.606c-.594-.835-1.05-1.25 1.417-2.681 0 0-3.874.967-2.02 3.097M17.3 19.955s.679.559-.747.991c-2.712.822-11.288 1.069-13.669.033-.856-.373.75-.89 1.254-.999.527-.114.828-.093.828-.093-.953-.671-6.156 1.317-2.643 1.887 9.58 1.553 17.462-.7 14.977-1.819M9.292 13.21s-4.362 1.036-1.544 1.412c1.189.159 3.561.123 5.77-.062 1.806-.152 3.618-.477 3.618-.477l-1.098.478c-4.437 1.164-13.013.622-10.542-.569 2.088-1.005 3.796-.782 3.796-.782M15.69 17.045c4.506-2.34 2.421-4.589.968-4.285-.355.074-.514.138-.514.138s.132-.207.385-.296c2.874-1.01 5.086 2.981-.928 4.562 0 0 .07-.062.089-.119M14.401 0s2.494 2.494-2.365 6.33c-3.896 3.077-.889 4.832 0 6.836-2.274-2.053-3.943-3.858-2.824-5.54 1.644-2.469 6.197-3.665 5.189-7.626M9.734 23.924c4.322.277 10.959-.154 11.116-2.198 0 0-.302.775-3.572 1.391-3.688.694-8.239.613-10.937.168 0 0 .553.457 3.393.639"/></svg>
+                </div>
+                <span class="tech-name">Java</span>
+              </div>
+              <div class="tech-item" data-tech="dart">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.105 4.105S9.158 1.58 11.684.316a3.079 3.079 0 0 1 1.481-.315c.766.047 1.677.788 1.677.788L24 9.948V14.5l-6.5 6.5-8.553-2.043S4.5 16.5 2 14C-.5 11.5.105 8.105.105 8.105l4-4z"/><path d="M14 24l-3.5-3.5 6-6L20 18v2l-6 4z" opacity=".5"/></svg>
+                </div>
+                <span class="tech-name">Dart</span>
+              </div>
+              <div class="tech-item" data-tech="javascript">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.405-.6-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg>
+                </div>
+                <span class="tech-name">JavaScript</span>
+              </div>
+              <div class="tech-item" data-tech="python">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.388 0 5.75.26 5.75 3.2v2.35h6.5v.8H3.8C1.398 6.35 0 8.485 0 11.2c0 2.716.99 4.44 3.8 4.44h2.2v-2.86c0-2.5 2.1-4.64 4.8-4.64h6.4c2.2 0 3.8-1.84 3.8-4V3.2C21 .64 19 0 16.8 0h-4.8zm-3.2 1.84c.8 0 1.4.64 1.4 1.44s-.6 1.44-1.4 1.44c-.8 0-1.4-.64-1.4-1.44s.6-1.44 1.4-1.44z"/><path d="M18 8.36v2.86c0 2.5-2.1 4.64-4.8 4.64H6.8c-2.2 0-3.8 1.84-3.8 4v.94C3 23.36 5 24 7.2 24h4.8c6.612 0 6.25-.26 6.25-3.2v-2.35h-6.5v-.8h8.45c2.402 0 3.8-2.135 3.8-4.85 0-2.716-.99-4.44-3.8-4.44H18zm-2.8 10.8c.8 0 1.4.64 1.4 1.44 0 .8-.6 1.44-1.4 1.44-.8 0-1.4-.64-1.4-1.44 0-.8.6-1.44 1.4-1.44z"/></svg>
+                </div>
+                <span class="tech-name">Python</span>
+              </div>
+              <div class="tech-item" data-tech="html">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.07-.999.29-3.089H5.555l.933 10.303h7.115l-.36 3.969-1.26.337-1.244-.337-.082-.906H8.472l.158 1.789 3.353.949 3.35-.93.534-5.571H8.531z"/></svg>
+                </div>
+                <span class="tech-name">HTML/CSS</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-category" id="tech-frontend">
+            <h3 class="tech-category-title">Frontend & Mobile</h3>
+            <div class="tech-grid">
+              <div class="tech-item" data-tech="flutter">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.357L14.314 0zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z"/></svg>
+                </div>
+                <span class="tech-name">Flutter</span>
+              </div>
+              <div class="tech-item" data-tech="react">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 13.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm7.463-4.1c-.267-.087-.537-.168-.81-.243.058-.24.11-.477.157-.71.7-3.54.2-6.39-1.46-7.35-1.57-.9-4.2.13-6.88 2.55-.18.16-.35.33-.52.5-.17-.18-.35-.35-.53-.52C6.73.23 4.1-.8 2.5.1.9.97.4 3.69 1.05 7.1c.05.26.11.52.18.78-.29.08-.57.17-.84.27C-2.3 9.33-2.3 12.97.4 14.13c.27.1.55.19.84.27-.07.27-.13.54-.18.81-.64 3.34-.14 5.96 1.45 6.88 1.62.93 4.15-.15 6.78-2.48.18-.16.36-.32.53-.49.17.17.34.33.52.49 2.63 2.33 5.16 3.41 6.78 2.48 1.59-.92 2.09-3.54 1.45-6.88-.05-.27-.11-.54-.18-.81.29-.08.57-.17.84-.27 2.7-1.16 2.7-4.8 0-4.8zM4.18 2.77c.93-.54 3 .37 5.14 2.47.17.16.34.32.5.49a22.5 22.5 0 0 0-2.36 2.87c-1.3.1-2.57.28-3.78.57.05-.23.1-.45.17-.68.59-2.95.27-5.19-.67-5.72zm7.82 8.73a12 12 0 0 1 0 1c-.76 0-1.51-.04-2.22-.1a20.2 20.2 0 0 1-1.5-2.28c.45-.8.95-1.55 1.5-2.27.72-.06 1.46-.1 2.22-.1h.8c.76 0 1.5.04 2.22.1.55.72 1.05 1.47 1.5 2.27.46.8.87 1.6 1.22 2.4-.35.8-.76 1.6-1.22 2.4-.45.8-.95 1.55-1.5 2.27-.72.06-1.46.1-2.22.1h-.8z"/></svg>
+                </div>
+                <span class="tech-name">React</span>
+              </div>
+              <div class="tech-item" data-tech="nextjs">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.572 0c-.176 0-.31.001-.358.007a19.76 19.76 0 0 1-.364.033C7.443.346 4.25 2.185 2.228 5.012a11.875 11.875 0 0 0-2.119 5.243c-.096.659-.108.854-.108 1.747s.012 1.089.108 1.748c.652 4.506 3.86 8.292 8.209 9.695.779.25 1.6.422 2.534.525.363.04 1.935.04 2.299 0 1.611-.178 2.977-.577 4.323-1.264.207-.106.247-.134.219-.158-.02-.013-.9-1.193-1.955-2.62l-1.919-2.592-2.404-3.558a338.739 338.739 0 0 0-2.422-3.556c-.009-.002-.018 1.579-.023 3.51-.007 3.38-.01 3.515-.052 3.595a.426.426 0 0 1-.206.214c-.075.037-.14.044-.495.044H7.81l-.108-.068a.438.438 0 0 1-.157-.171l-.049-.106.006-4.703.007-4.705.073-.091a.637.637 0 0 1 .174-.143c.096-.047.134-.051.54-.051.478 0 .558.018.682.154.035.038 1.337 1.999 2.895 4.361a10760.433 10760.433 0 0 0 4.735 7.17l1.9 2.878.096-.063a12.317 12.317 0 0 0 2.466-2.163 11.944 11.944 0 0 0 2.824-6.134c.096-.66.108-.854.108-1.748 0-.893-.012-1.088-.108-1.747-.652-4.506-3.86-8.292-8.208-9.695a12.597 12.597 0 0 0-2.499-.523A33.119 33.119 0 0 0 11.573 0zm4.069 7.217c.347 0 .408.005.486.047a.473.473 0 0 1 .237.277c.018.06.023 1.365.018 4.304l-.006 4.218-.744-1.14-.746-1.14v-3.066c0-1.982.01-3.097.023-3.15a.478.478 0 0 1 .233-.296c.096-.05.13-.054.5-.054z"/></svg>
+                </div>
+                <span class="tech-name">Next.js</span>
+              </div>
+              <div class="tech-item" data-tech="tailwind">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C13.666 10.618 15.027 12 18.001 12c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C16.337 6.182 14.976 4.8 12.001 4.8zm-6 7.2c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624 1.177 1.194 2.538 2.576 5.512 2.576 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C10.337 13.382 8.976 12 6.001 12z"/></svg>
+                </div>
+                <span class="tech-name">Tailwind</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-category" id="tech-backend">
+            <h3 class="tech-category-title">Backend & Databases</h3>
+            <div class="tech-grid">
+              <div class="tech-item" data-tech="nodejs">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.998 24c-.321 0-.641-.084-.922-.247L8.14 22.016c-.438-.245-.224-.332-.08-.383.659-.229.793-.281 1.497-.681.074-.041.17-.025.245.019l2.255 1.339a.307.307 0 0 0 .285 0l8.795-5.076a.29.29 0 0 0 .141-.252V6.897a.296.296 0 0 0-.143-.257L12.284 1.57a.282.282 0 0 0-.28 0L3.215 6.64a.296.296 0 0 0-.143.255v10.085c0 .105.055.201.143.252l2.41 1.392c1.307.654 2.108-.116 2.108-.89V7.787c0-.149.119-.265.267-.265h1.166c.145 0 .267.116.267.265v9.947c0 1.743-.949 2.744-2.604 2.744-.508 0-.909 0-2.025-.55l-2.309-1.33A1.854 1.854 0 0 1 1.573 17.1V6.998c0-.652.346-1.261.921-1.588l8.795-5.08a1.91 1.91 0 0 1 1.837 0l8.795 5.08c.575.327.922.936.922 1.588V17.1c0 .652-.347 1.262-.922 1.588l-8.795 5.076c-.28.163-.6.236-.928.236z"/></svg>
+                </div>
+                <span class="tech-name">Node.js</span>
+              </div>
+              <div class="tech-item" data-tech="expressjs">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 18.588a1.529 1.529 0 0 1-1.895-.72l-3.45-4.771-.5-.667-4.003 5.444a1.466 1.466 0 0 1-1.802.708l5.158-6.92-4.798-6.251a1.595 1.595 0 0 1 1.9.666l3.576 4.83 3.596-4.81a1.435 1.435 0 0 1 1.788-.668L21.708 7.9l-2.522 3.283a.666.666 0 0 0 0 .994l4.804 6.412zM.002 11.576l.42-2.075c1.154-4.103 5.858-5.81 9.094-3.27 1.895 1.489 2.368 3.597 2.275 5.973H1.116C.943 16.447 4.005 19.009 7.92 17.7a4.078 4.078 0 0 0 2.582-2.876c.207-.666.548-.78 1.174-.588a5.417 5.417 0 0 1-2.589 3.957 6.272 6.272 0 0 1-7.306-.933 6.575 6.575 0 0 1-1.64-3.858c0-.235-.08-.455-.134-.666A88.33 88.33 0 0 1 0 11.577zm1.127-.286h9.654c-.042-3.368-2.387-5.768-5.452-5.768-3.2 0-5.114 2.405-4.202 5.768z"/></svg>
+                </div>
+                <span class="tech-name">Express.js</span>
+              </div>
+              <div class="tech-item" data-tech="firebase">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.89 15.672L6.255.461A.542.542 0 0 1 7.27.288l2.543 4.771zm16.794 3.692l-2.25-14a.54.54 0 0 0-.919-.295L3.316 19.365l7.856 4.427a1.621 1.621 0 0 0 1.588 0zM14.3 7.147l-1.82-3.482a.542.542 0 0 0-.96 0L3.53 17.984z"/></svg>
+                </div>
+                <span class="tech-name">Firebase</span>
+              </div>
+              <div class="tech-item" data-tech="mysql">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.405 5.501c-.115 0-.193.014-.274.033v.013h.014c.054.104.146.18.214.273.054.107.1.214.154.32l.014-.015c.094-.066.14-.172.14-.333-.04-.047-.046-.094-.08-.14-.04-.067-.126-.1-.18-.153zM5.77 18.695h-.927a50.854 50.854 0 0 0-.27-4.41h-.008l-1.41 4.41H2.45l-1.4-4.41h-.01c-.03 1.393-.063 2.847-.092 4.41H0c.058-1.968.12-3.942.192-5.922h1.32l1.245 3.898h.008l1.227-3.898h1.26c.1 2.073.166 4.015.202 5.922h.318zm2.397-4.283c-.19-.078-.432-.098-.7-.098-.163 0-.35.017-.537.05v4.33h-.81v-4.942a6.89 6.89 0 0 1 1.448-.152c.153 0 .3.013.432.04.12.027.22.073.305.134v.638z"/></svg>
+                </div>
+                <span class="tech-name">MySQL</span>
+              </div>
+              <div class="tech-item" data-tech="mongodb">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.193 9.555c-1.264-5.58-4.252-7.414-4.573-8.115-.28-.394-.53-.954-.735-1.44-.036.495-.055.685-.523 1.184-.723.566-4.438 3.682-4.74 10.02-.282 5.912 4.27 9.435 4.888 9.884l.07.05A73.49 73.49 0 0 1 11.91 24h.123c.136-.085.218-.18.356-.276.467-.324 4.796-3.3 4.804-9.358v-.4c0-1.906-.443-3.458-1-4.411z"/></svg>
+                </div>
+                <span class="tech-name">MongoDB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-category" id="tech-tools">
+            <h3 class="tech-category-title">Tools & Workflow</h3>
+            <div class="tech-grid">
+              <div class="tech-item" data-tech="git">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.546 10.93L13.067.452a1.55 1.55 0 0 0-2.188 0L8.708 2.627l2.76 2.76a1.838 1.838 0 0 1 2.327 2.341l2.66 2.66a1.838 1.838 0 1 1-1.103 1.04l-2.48-2.48v6.53a1.838 1.838 0 1 1-1.513-.124V8.858a1.838 1.838 0 0 1-.998-2.41L7.636 3.724.454 10.906a1.55 1.55 0 0 0 0 2.188l10.48 10.477a1.55 1.55 0 0 0 2.186 0l10.426-10.454a1.55 1.55 0 0 0 0-2.188z"/></svg>
+                </div>
+                <span class="tech-name">Git</span>
+              </div>
+              <div class="tech-item" data-tech="github">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                </div>
+                <span class="tech-name">GitHub</span>
+              </div>
+              <div class="tech-item" data-tech="vscode">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.15 2.587L18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448v10.896z"/></svg>
+                </div>
+                <span class="tech-name">VS Code</span>
+              </div>
+              <div class="tech-item" data-tech="android-studio">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.002 2.5l-7 3.876v7.251l7 3.876 7-3.876V6.376l-7-3.876zm0 1.58l5.61 3.105v5.634L12.002 15.924 6.392 12.819V7.185L12.002 4.08zM6.86 3.298L.5 6.763v10.476L6.86 20.702l2.8-1.543-.001-1.803-2.8 1.543L2.5 16.48V7.522l4.359-2.419 2.8 1.543.001-1.803L6.86 3.298zm10.282 0l-2.8 1.543v1.803l2.8-1.543L21.5 7.522v8.958l-4.359 2.419-2.8-1.543-.001 1.803 2.8 1.543L23.5 17.24V6.763l-6.358-3.465z"/></svg>
+                </div>
+                <span class="tech-name">Android Studio</span>
+              </div>
+              <div class="tech-item" data-tech="figma">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.354-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.015-4.49-4.491s2.014-4.49 4.49-4.49h4.588v8.981zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019 0 1.665 1.354 3.02 3.019 3.02h3.117V8.981H8.148zm0 14.538c-2.476 0-4.49-2.015-4.49-4.491s2.014-4.49 4.49-4.49 4.49 2.014 4.49 4.49-2.014 4.491-4.49 4.491zm0-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02 3.019-1.355 3.019-3.02c0-1.664-1.354-3.019-3.019-3.019z"/></svg>
+                </div>
+                <span class="tech-name">Figma</span>
+              </div>
+              <div class="tech-item" data-tech="vercel">
+                <div class="tech-icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 22.525H0l12-21.05 12 21.05z"/></svg>
+                </div>
+                <span class="tech-name">Vercel</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-contact">
+      <div class="section-inner">
+        <div class="section-label">05 — Connect</div>
+        <h2 class="section-heading contact-heading">
+          <span class="heading-line">Let's build</span>
+          <span class="heading-line">something</span>
+          <span class="heading-line"><em>remarkable.</em></span>
+        </h2>
+        <p class="contact-text">I'm always open to discussing new projects, hackathon collaborations, internship opportunities, or creative ideas. Let's create something extraordinary together.</p>
+        <a href="mailto:harshitsingh1128@gmail.com" class="contact-email" id="contact-email">harshitsingh1128@gmail.com</a>
+        <div class="contact-links" id="contact-links">
+          <a href="https://github.com/harshitsingh1128" target="_blank" rel="noopener" class="contact-link" id="link-github">GitHub</a>
+          <a href="https://linkedin.com/in/harshit-singh-882b46309" target="_blank" rel="noopener" class="contact-link" id="link-linkedin">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <span class="footer-text">© 2025 Harshit Singh. Crafted with intention.</span>
+      </div>
+    </footer>
+
+  </main>
+
+</body>
+</html>
